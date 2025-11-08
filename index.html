@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutTepadja - Analisa Usaha Tani Tebu Padi Jagung</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f4f7f6;
+        }
+        /* Custom clip path for the hero section background effect */
+        .clip-path-hero {
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0% 100%);
+        }
+        .shadow-green {
+            box-shadow: 0 10px 15px -3px rgba(34, 197, 94, 0.5), 0 4px 6px -2px rgba(34, 197, 94, 0.25);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header / Navbar -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-green-600 tracking-wider">Aut<span class="text-gray-800">Tepadja</span></a>
+            <nav class="space-x-4 sm:space-x-8 text-sm sm:text-base">
+                <a href="#fitur" class="text-gray-600 hover:text-green-600 transition duration-150">Fitur</a>
+                <a href="#download-section" class="text-gray-600 hover:text-green-600 transition duration-150 font-medium">Unduh APK</a>
+                <a href="#kontak" class="text-gray-600 hover:text-green-600 transition duration-150">Kontak</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <section class="bg-gradient-to-br from-green-600 to-green-800 text-white pt-20 pb-40 md:pt-28 md:pb-60 clip-path-hero">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-4 animate-fadeInUp">
+                Petani Cerdas, Panen Lebih Maksimal
+            </h1>
+            <p class="text-xl sm:text-2xl font-light mb-10 opacity-90 max-w-4xl mx-auto animate-fadeInUp delay-200">
+                Aplikasi AutTepadja: Lebih Mudah & Cepat Menganalisa Hasil Usaha Tani Anda, Tinggal Klik.
+            </p>
+            
+            <a href="#download-section" class="inline-block px-10 py-4 bg-yellow-400 text-gray-900 font-bold text-lg rounded-xl shadow-2xl transition duration-300 hover:bg-yellow-500 hover:transform hover:translate-y-[-2px] shadow-green animate-bounce-slow">
+                Unduh Aplikasi Sekarang!
+            </a>
+            
+            <p class="mt-4 text-sm opacity-80">Gratis digunakan, tersedia untuk perangkat Android (via APK).</p>
+        </div>
+    </section>
+
+    <!-- 2. Features Section -->
+    <section id="fitur" class="py-16 md:py-24 bg-white -mt-20 md:-mt-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-green-600 font-semibold uppercase tracking-wider">FITUR UNGGULAN</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-800 mt-2">Mudah Menganalisis Hasil Usaha Tani</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Feature Card 1 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-lg border-t-4 border-green-500 hover:shadow-xl transition duration-300 text-center">
+                    <svg class="w-10 h-10 text-green-600 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Analisis Hasil Tebu</h3>
+                    <p class="text-gray-600 text-sm">Anda Dapat Menganalisa Hasil Panen Usaha Tebu, dan Bisa Mengetahui Hasil dari Tebu.</p>
+                </div>
+                <!-- Feature Card 2 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-lg border-t-4 border-green-500 hover:shadow-xl transition duration-300 text-center">
+                    <svg class="w-10 h-10 text-green-600 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Analisis Hasil Padi</h3>
+                    <p class="text-gray-600 text-sm">Anda Dapat Menganalisa Hasil Panen Usaha Padi, dan Bisa Mengetahui Hasil dari Padi.</p>
+                </div>
+                <!-- Feature Card 3 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-lg border-t-4 border-green-500 hover:shadow-xl transition duration-300 text-center">
+                    <svg class="w-10 h-10 text-green-600 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Analisis Hasil Jagung</h3>
+                    <p class="text-gray-600 text-sm">Anda Dapat Menganalisa Hasil Panen Usaha Jagung, dan Bisa Mengetahui Hasil dari Jagung.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Download Module (Integrasi Logic APK) -->
+    <section id="download-section" class="py-16 md:py-24 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-10">
+            
+            <!-- Left Side: App Showcase -->
+            <div class="md:w-1/2">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-green-700 mb-4">Mulai Sekarang! Dapatkan Rilis Terbaru</h2>
+                <p class="text-lg text-gray-600 mb-6">Unduh file APK resmi kami. Anda mendapatkan versi paling mutakhir dan stabil.</p>
+                <div class="w-48 h-auto bg-gray-300 rounded-xl shadow-xl overflow-hidden mx-auto md:mx-0">
+                    <!-- Placeholder visual ponsel -->
+                    
+                </div>
+            </div>
+            
+            <!-- Right Side: Download Card (dari kode sebelumnya) -->
+            <div class="md:w-1/2 w-full max-w-md bg-white rounded-2xl shadow-2xl p-6 md:p-8 transition duration-500 border-t-4 border-green-500">
+                <h3 class="text-2xl font-bold text-gray-800 mb-4">Status Rilis</h3>
+                
+                <!-- Informasi Rilis Terbaru -->
+                <div class="bg-green-50 border-l-4 border-green-500 p-4 rounded-lg mb-6 shadow-inner">
+                    <h4 class="text-xl font-bold text-gray-800 mb-1">Versi: <span id="version-name" class="text-green-600">...</span></h4>
+                    <div id="loading-indicator" class="text-sm text-green-600 flex items-center">
+                         <svg class="animate-spin -ml-1 mr-2 h-4 w-4 text-green-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>
+                         Memuat data lokal...
+                    </div>
+                    
+                    <p class="text-gray-600 mt-3 font-medium text-sm">Catatan Rilis:</p>
+                    <ul id="release-notes" class="list-disc list-inside text-gray-700 ml-4 mt-1 space-y-1 text-sm">
+                        <!-- Notes akan dimuat di sini -->
+                    </ul>
+                </div>
+                
+                <!-- Tombol Unduh -->
+                <button id="download-button" disabled
+                    class="w-full flex items-center justify-center space-x-3 bg-yellow-500 text-gray-900 font-bold py-4 px-6 rounded-xl shadow-lg transition duration-300 opacity-50 cursor-not-allowed hover:bg-yellow-600">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                    <span id="button-text">Unduh APK</span>
+                </button>
+
+                <!-- Catatan Penting Google Drive -->
+                <div class="mt-4 p-3 bg-red-100 border-l-4 border-red-500 rounded-lg text-xs text-gray-700">
+                    <p class="font-bold mb-1">PERHATIAN PENGEMBANG:</p>
+                    <p>setelah megunduh file selanjutnya install pada android anda.</p>
+                </div>
+
+                <!-- Pesan Status/Error -->
+                <p id="status-message" class="text-center mt-3 text-sm text-red-500 hidden"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Footer & Kontak -->
+    <footer id="kontak" class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="text-2xl font-bold text-green-400 mb-4">Hubungi Kami</h3>
+            <p class="text-gray-400">Jika ada pertanyaan atau masalah unduhan, silakan hubungi tim dukungan kami.</p>
+            <p class="mt-2 text-lg font-medium text-white">auttepadja@gmail.com</p>
+            <p class="mt-8 pt-6 border-t border-gray-700 text-sm text-gray-500">
+                &copy; 2025 Auttepadja. Dibuat dengan semangat pertanian Smart & Efisien.
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Logic -->
+    <script>
+        const downloadButton = document.getElementById('download-button');
+        const versionNameEl = document.getElementById('version-name');
+        const releaseNotesEl = document.getElementById('release-notes');
+        const loadingIndicator = document.getElementById('loading-indicator');
+        const buttonTextEl = document.getElementById('button-text');
+        const statusMessageEl = document.getElementById('status-message');
+
+        // *** DATA RILIS TERBARU (HARDCODED) ***
+        // Ubah objek ini setiap kali Anda merilis versi baru.
+        const LATEST_RELEASE_DATA = {
+            version_name: "1.0.0",
+            version_code: 210,
+            // GANTI 'ID_FILE_ANDA_DI_GOOGLE_DRIVE' dengan ID file APK Anda.
+            download_url: "https://drive.google.com/file/d/1df-oBh0V2Ph4aeUU0rdiddWMvPixPuSB/view?usp=sharing", 
+            release_notes: [
+                "Menganalisa Usaha Pertanian Tebu.",
+                "Menganalisa Usaha Pertanian Padi.",
+                "Menganalisa Usaha Pertanian Jagung.",
+                "Ada Riwayat Analisa yang Telah Dilakukan."
+            ],
+            release_date: "2025-11-08"
+        };
+        // ***************************************
+
+        // Fungsi untuk mengunduh file
+        const handleDownload = (url) => {
+            if (!url || url.includes("ID_FILE_ANDA_DI_GOOGLE_DRIVE")) {
+                displayStatus('ERROR: Harap ganti ID file Google Drive di kode JavaScript!', true);
+                return;
+            }
+            // Menggunakan tag <a> temporer untuk memicu unduhan file dari URL
+            const link = document.createElement('a');
+            link.href = url;
+            link.target = '_blank'; // Buka di tab baru (opsional)
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            
+            displayStatus('Pengunduhan dimulai! Cek notifikasi Anda.', false);
+        };
+
+        // Fungsi untuk menampilkan pesan status
+        const displayStatus = (message, isError) => {
+            statusMessageEl.textContent = message;
+            statusMessageEl.classList.remove('hidden', 'text-red-500', 'text-green-600');
+            statusMessageEl.classList.add(isError ? 'text-red-500' : 'text-green-600');
+        };
+
+        // Fungsi untuk memuat data rilis (dari variabel lokal)
+        function loadLatestRelease() {
+            // Kita tetap menggunakan delay sedikit untuk simulasi pemuatan yang lebih baik
+            setTimeout(() => {
+                loadingIndicator.classList.add('hidden');
+                
+                const release = LATEST_RELEASE_DATA;
+                
+                // 1. Update UI dengan Metadata
+                versionNameEl.textContent = `v${release.version_name}`;
+                
+                // 2. Tampilkan Catatan Rilis
+                releaseNotesEl.innerHTML = release.release_notes.map(note => `<li>${note}</li>`).join('');
+
+                // 3. Aktifkan Tombol Unduh
+                downloadButton.disabled = false;
+                downloadButton.classList.remove('opacity-50', 'cursor-not-allowed');
+                downloadButton.classList.add('bg-yellow-500', 'hover:bg-yellow-600');
+                buttonTextEl.textContent = `Unduh APK v${release.version_name}`;
+
+                // 4. Tambahkan Event Listener ke Tombol
+                downloadButton.onclick = () => handleDownload(release.download_url);
+
+            }, 1000); // Delay 1 detik
+        }
+
+        // Jalankan saat halaman dimuat
+        window.onload = loadLatestRelease;
+
+    </script>
+</body>
+</html>
